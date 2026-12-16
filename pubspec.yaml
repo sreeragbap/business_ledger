@@ -8,15 +8,15 @@ environment:
 
 dependencies:
   auto_route: ^11.2.0
-  bloc: ^9.2.1
-  bloc_concurrency: ^0.3.0
+  bloc: ^9.2.3
+  bloc_concurrency: ^0.3.2
   collection: ^1.19.1
   connectivity_plus: ^7.3.2
   # SHA-256 of the Sign in with Apple nonce.
-  crypto: ^3.0.7
+  crypto: ^3.0.8
   # On-device store (SQLite): every screen reads from it, so the app works
   # offline; the sync engine keeps it in step with Supabase.
-  drift: ^2.34.4
+  drift: ^2.36.0
   drift_flutter: ^0.3.1
   equatable: ^3.0.0
   firebase_auth: ^6.7.0
@@ -24,12 +24,12 @@ dependencies:
   firebase_crashlytics: ^5.4.0
   flutter:
     sdk: flutter
-  flutter_bloc: ^9.1.1
+  flutter_bloc: ^9.1.3
   flutter_screenutil: ^5.9.3
   get_it: ^9.3.0
   google_sign_in: ^7.2.0
   # Only to recognise its ClientException (no network) in AppException.
-  http: ^1.6.0
+  http: ^1.7.0
   injectable: ^3.0.0
   intl: ^0.20.3
   json_annotation: ^4.12.0
@@ -45,19 +45,19 @@ dependencies:
   sign_in_with_apple: ^8.2.0
   # Data backend: Postgres via PostgREST (tables + RPCs). Auth stays with
   # Firebase: the Firebase ID token is the bearer token (third-party auth).
-  supabase_flutter: ^2.18.3
-  uuid: ^4.6.0
+  supabase_flutter: ^2.18.5
+  uuid: ^4.7.0
 
 dev_dependencies:
-  auto_route_generator: ^10.6.0
-  bloc_test: ^10.0.0
+  auto_route_generator: ^10.7.0
+  bloc_test: ^10.0.2
   build_runner: ^2.15.1
   drift_dev: ^2.34.0
   flutter_launcher_icons: ^0.14.4
   flutter_test:
     sdk: flutter
-  injectable_generator: ^3.1.3
-  json_serializable: ^6.14.1
+  injectable_generator: ^3.1.4
+  json_serializable: ^6.15.2
   mocktail: ^1.0.5
   very_good_analysis: ^10.3.0
 flutter:
